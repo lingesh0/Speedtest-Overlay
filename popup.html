@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpeedTest Overlay</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>SpeedTest Overlay</h1>
+    <p class="subtitle">One-click ping, download, upload check</p>
+  </header>
+
+  <main>
+    <section class="metrics">
+      <div class="metric">
+        <label>Ping</label>
+        <div id="ping" class="value">-- ms</div>
+      </div>
+      <div class="metric">
+        <label>Download</label>
+        <div id="download" class="value">-- Mbps</div>
+      </div>
+      <div class="metric">
+        <label>Upload</label>
+        <div id="upload" class="value">-- Mbps</div>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button id="runBtn">Run Test</button>
+      <button id="clearBtn" class="secondary">Clear History</button>
+    </div>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+      <span id="progressText">Idle</span>
+    </div>
+
+    <canvas id="historyCanvas" width="360" height="120"></canvas>
+  </main>
+
+  <footer>
+    <span id="lastTest">Last test: —</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "SpeedTest Overlay",
+  "version": "1.0.1",
+  "description": "Lightweight popup to measure ping, download, and upload with history graph.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SpeedTest Overlay"
+  },
+  "permissions": ["storage", "activeTab"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
